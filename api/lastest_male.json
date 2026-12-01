@@ -1,13 +1,13 @@
 {
-  "date": "2026-11-30",
-  "prev_date": "2026-11-29",
+  "date": "2026-12-01",
+  "prev_date": "2026-11-30",
   "gender": "male",
   "types": [
     {
       "type": "all",
       "url": "api/lastest_male/all.json",
       "category_count": 19,
-      "book_count": 370
+      "book_count": 380
     },
     {
       "type": "西方奇幻",
@@ -72,7 +72,7 @@
     {
       "type": "都市脑洞",
       "url": "api/lastest_male/%E9%83%BD%E5%B8%82%E8%84%91%E6%B4%9E.json",
-      "book_count": 10
+      "book_count": 20
     },
     {
       "type": "玄幻脑洞",
