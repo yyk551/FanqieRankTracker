@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-01",
-  "prev_date": "2026-11-30",
+  "date": "2026-12-02",
+  "prev_date": "2026-12-01",
   "gender": "male",
   "types": [
     {
       "type": "all",
       "url": "api/lastest_male/all.json",
       "category_count": 19,
-      "book_count": 380
+      "book_count": 359
     },
     {
       "type": "西方奇幻",
@@ -27,7 +27,7 @@
     {
       "type": "都市日常",
       "url": "api/lastest_male/%E9%83%BD%E5%B8%82%E6%97%A5%E5%B8%B8.json",
-      "book_count": 20
+      "book_count": 0
     },
     {
       "type": "都市修真",
@@ -47,7 +47,7 @@
     {
       "type": "战神赘婿",
       "url": "api/lastest_male/%E6%88%98%E7%A5%9E%E8%B5%98%E5%A9%BF.json",
-      "book_count": 20
+      "book_count": 19
     },
     {
       "type": "都市种田",
